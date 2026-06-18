@@ -1,0 +1,6 @@
+{
+  "_comment": "No real API data is committed to this repository. Before running the app, replace this file with a valid DEV export of the home API response. Signed Mux video tokens expire; re-export when playback returns 403 (posters still show).",
+  "data": {
+    "components": []
+  }
+}
